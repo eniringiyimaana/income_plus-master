@@ -54,3 +54,4 @@ config/config.php
 # Idea Directories
 .idea
 *.iml
+.env
